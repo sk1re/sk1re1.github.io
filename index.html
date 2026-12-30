@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, maximum-scale=2.0, minimum-scale=0.5">
+    <title>С нови нови 2027 года!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Dancing+Script:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/newyear.css">
+    <noscript>
+        <meta http-equiv="refresh" content="3;url=letter.html">
+    </noscript>
+</head>
+<body>
+    <div class="floating-bg" id="floatingBg"></div>
+
+    <!-- ЗДЕСЬ МОЖНО ПОМЕНЯТЬ ТЕКСТ -->
+    <a href="letter.html" class="splash-wrapper" id="splashLink">
+        <div class="splash-text">
+            <div class="splash-line-1">с нови нови 2027 года</div>
+            <div class="splash-line-2">машк владимиравна</div>
+        </div>
+        <div class="splash-hint">нажми, чтобы открыть</div>
+    </a>
+
+    <script src="js/snow.js"></script>
+    <script>
+        (function () {
+            const link = document.getElementById('splashLink');
+            if (!link) return;
+            const url = link.getAttribute('href');
+            let redirected = false;
+
+            function go(e) {
+                if (e) e.preventDefault();
+                if (redirected) return;
+                redirected = true;
+                document.body.style.transition = 'opacity 0.55s ease';
+                document.body.style.opacity = '0';
+                setTimeout(() => { window.location.href = url; }, 500);
+            }
+
+            link.addEventListener('click', go);
+            // авто-переход, если не кликнул
+            setTimeout(() => go(), 4500);
+        })();
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, maximum-scale=2.0, minimum-scale=0.5">
+    <title>Где подарок?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Dancing+Script:wght@700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/newyear.css">
+</head>
+<body>
+    <div class="floating-bg" id="floatingBg"></div>
+
+    <div class="main-wrapper">
+        <div class="gift-scene" id="giftScene">
+
+            <div class="scratch-area" id="scratchArea" style="display:none;">
+                <div class="hint-text" id="hintText">
+                
+                    Подарок ждёт тебя
+                    <strong>в твоем "секретном месте Где жил твой помощник"</strong>
+                </div>
+                <canvas class="scratch-canvas" id="scratchCanvas"></canvas>
+            </div>
+
+            <p class="scratch-prompt" id="scratchPrompt" style="opacity:0;">сотри снег пальцем</p>
+
+            <div class="gift-wrap" id="giftWrap">
+                <div class="wrap-ribbon-v"></div>
+                <div class="wrap-ribbon-h"></div>
+                <div class="wrap-bow" id="wrapBow">🎀</div>
+            </div>
+        </div>
+
+        <a href="letter.html" class="next-btn" id="nextBtn">← к письму</a>
+    </div>
+
+    <script src="js/snow.js"></script>
+    <script src="js/hint.js"></script>
+</body>
+</html>
